@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0e17">
+  <title>Yousef Mohamed | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loader — pattern inspired by uiverse.io/Shoh2008/nervous-lizard-11 -->
+  <div id="pageLoader" class="ym-loader" role="status" aria-label="Loading page">
+    <div class="ym-loader__spinner" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="56" height="56">
+        <circle cx="32" cy="32" r="26" fill="none" stroke-width="6" stroke-linecap="round" class="ym-loader__track"/>
+        <path d="M40 32a12 12 0 1 0-12-12l3.3 3.3" fill="none" stroke-width="6" stroke-linecap="round" class="ym-loader__arc"/>
+      </svg>
+    </div>
+    <span class="ym-loader__text">Loading</span>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="noise"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="nav wrap" id="siteNav">
+    <a class="brand" href="#home" aria-label="Yousef — home">
+      <span class="brand-mark">Y</span><span>yousef<span class="accent">.</span></span>
+    </a>
+    <nav id="primaryNav" aria-label="Primary">
+      <a href="#about" data-en="About" data-ar="عنّي">About</a>
+      <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+      <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+      <a href="#contact" data-en="Contact" data-ar="التواصل">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-btn" id="langToggle" aria-label="Switch language">عربي</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy" data-hero-stagger>
+        <div class="eyebrow"><span class="pulse"></span><span data-en="AVAILABLE FOR SELECT PROJECTS" data-ar="متاح لمشاريع مختارة">AVAILABLE FOR SELECT PROJECTS</span></div>
+        <p class="intro" data-en="Hello, I'm" data-ar="مرحباً، أنا">Hello, I'm</p>
+        <h1>Yousef<br><span class="gradient">Mohamed.</span></h1>
+        <h2 data-en="Full Stack Developer" data-ar="مطوّر متكامل (Full Stack)">Full Stack Developer</h2>
+        <p class="hero-text" data-en="I build practical digital experiences — from web platforms and automation tools to bots and interactive projects." data-ar="أبني تجارب رقمية عملية — من منصات الويب وأدوات الأتمتة إلى البوتات والمشاريع التفاعلية.">I build practical digital experiences — from web platforms and automation tools to bots and interactive projects.</p>
+        <div class="hero-actions">
+          <a class="btn primary magnetic" href="#projects" data-en="View Projects" data-ar="مشاهدة المشاريع">View Projects</a>
+          <a class="btn secondary magnetic" href="#contact" data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</a>
+        </div>
+        <div class="hero-meta">
+          <span><i></i> Egypt</span>
+          <span aria-hidden="true">·</span>
+          <span data-en="Building & learning" data-ar="بناء وتعلّم مستمر">Building & learning</span>
+        </div>
+      </div>
+      <div class="hero-art" id="heroArt" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="core">
+          <span class="core-bracket">/></span>
+          <span class="core-caption">BUILD · CREATE · SHIP</span>
+        </div>
+        <div class="float-card card-code"><span class="dot purple"></span><span>const</span> <b>ideas</b> = <b>∞</b>;</div>
+        <div class="float-card card-status"><span class="status-check">✓</span><span data-en="Turning ideas into products" data-ar="أحوّل الأفكار إلى منتجات">Turning ideas into products</span></div>
+        <div class="spark s1">✳</div>
+        <div class="spark s2">✦</div>
+        <div class="spark s3">+</div>
+      </div>
+    </section>
+
+    <section class="stats wrap reveal" data-reveal>
+      <div><strong data-count="5" data-suffix="+">0+</strong><small data-en="Featured projects" data-ar="مشاريع مميزة">Featured projects</small></div>
+      <div><strong data-count="2">0</strong><small data-en="Languages" data-ar="لغتان">Languages</small></div>
+      <div><strong>∞</strong><small data-en="Ideas to build" data-ar="أفكار للتنفيذ">Ideas to build</small></div>
+    </section>
+
+    <section class="section wrap reveal" id="about" data-reveal>
+      <div class="section-head">
+        <p class="kicker" data-en="INTRODUCTION" data-ar="مقدمة">INTRODUCTION</p>
+        <h2 data-en="A little about me." data-ar="نبذة عني.">A little about me.</h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead" data-en="Curious by nature. Builder by choice." data-ar="فضولي بطبعي، وأصنع الأشياء باختياري.">Curious by nature. Builder by choice.</p>
+        <div class="about-copy">
+          <p data-en="I'm Yousef, a developer interested in building useful products that solve real problems. I work across web development, Python automation, and bot development, and enjoy taking ideas from a rough concept to a working experience." data-ar="أنا يوسف، مطوّر مهتم ببناء منتجات مفيدة تحل مشكلات حقيقية. أعمل على تطوير الويب وأتمتة المهام باستخدام Python وبناء البوتات، وأستمتع بتحويل الأفكار من مجرد تصور إلى تجربة تعمل بالفعل.">I'm Yousef, a developer interested in building useful products that solve real problems. I work across web development, Python automation, and bot development, and enjoy taking ideas from a rough concept to a working experience.</p>
+          <p class="muted" data-en="This portfolio highlights selected projects and technologies. Project descriptions are intentionally concise; links can be added once the public repositories or live demos are confirmed." data-ar="يعرض هذا الموقع مجموعة من المشاريع والتقنيات. أوصاف المشاريع مختصرة بشكل متعمد؛ يمكن إضافة الروابط بعد تأكيد المستودعات أو النسخ التجريبية.">This portfolio highlights selected projects and technologies. Project descriptions are intentionally concise; links can be added once the public repositories or live demos are confirmed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap reveal" id="projects" data-reveal>
+      <div class="section-head projects-heading">
+        <div>
+          <p class="kicker" data-en="SELECTED WORK" data-ar="أعمال مختارة">SELECTED WORK</p>
+          <h2 data-en="Things I've built." data-ar="مشاريع عملت عليها.">Things I've built.</h2>
+        </div>
+        <span class="section-note" data-en="A selection of experiments & products" data-ar="مجموعة من المنتجات والتجارب">A selection of experiments & products</span>
+      </div>
+      <div class="project-grid" data-stagger>
+        <article class="project-card reveal-card" data-tilt>
+          <div class="project-visual visual-green">
+            <span class="visual-icon">◈</span>
+            <span class="visual-label" data-en="AUTOMATION / BOT" data-ar="أتمتة / بوت">AUTOMATION / BOT</span>
+            <div class="visual-word">TOJI BOT</div>
+          </div>
+          <div class="project-info">
+            <div class="project-top"><h3>TOJI BOT</h3><span class="project-num">01</span></div>
+            <p data-en="A WhatsApp automation bot built with Node.js and the Baileys ecosystem, with modular commands and utility features." data-ar="بوت أتمتة لواتساب مبني باستخدام Node.js ومكتبة Baileys، مع أوامر وخصائص قابلة للتوسعة.">A WhatsApp automation bot built with Node.js and the Baileys ecosystem, with modular commands and utility features.</p>
+            <div class="tags"><span>Node.js</span><span>JavaScript</span><span>Baileys</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-card" data-tilt>
+          <div class="project-visual visual-gold">
+            <span class="visual-icon">▦</span>
+            <span class="visual-label" data-en="EDTECH / PLATFORM" data-ar="تعليم / منصة">EDTECH / PLATFORM</span>
+            <div class="visual-word">EDUVERSE</div>
+          </div>
+          <div class="project-info">
+            <div class="project-top"><h3>EDUVERSE</h3><span class="project-num">02</span></div>
+            <p data-en="An education platform concept with dedicated experiences for owners, teachers, parents, and students." data-ar="تصور لمنصة تعليمية تضم واجهات وتجارب مخصصة للمالك والمعلم وولي الأمر والطالب.">An education platform concept with dedicated experiences for owners, teachers, parents, and students.</p>
+            <div class="tags"><span>Web</span><span>TypeScript</span><span>Prisma</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-card" data-tilt>
+          <div class="project-visual visual-blue">
+            <span class="visual-icon">⌘</span>
+            <span class="visual-label" data-en="PYTHON / AUTOMATION" data-ar="بايثون / أتمتة">PYTHON / AUTOMATION</span>
+            <div class="visual-word">QUREO SOLVER</div>
+          </div>
+          <div class="project-info">
+            <div class="project-top"><h3>QUREO SOLVER</h3><span class="project-num">03</span></div>
+            <p data-en="A Python-based automation project exploring browser workflows and educational platform integrations." data-ar="مشروع أتمتة باستخدام Python يستكشف التعامل مع المتصفح والتكامل مع المنصات التعليمية.">A Python-based automation project exploring browser workflows and educational platform integrations.</p>
+            <div class="tags"><span>Python</span><span>Playwright</span><span>FastAPI</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-card" data-tilt>
+          <div class="project-visual visual-pink">
+            <span class="visual-icon">✳</span>
+            <span class="visual-label" data-en="WEB / COMMERCE" data-ar="ويب / تجارة">WEB / COMMERCE</span>
+            <div class="visual-word">MOMENTS CAFE</div>
+          </div>
+          <div class="project-info">
+            <div class="project-top"><h3>MOMENTS CAFE</h3><span class="project-num">04</span></div>
+            <p data-en="A café menu and ordering website concept focused on clear product presentation and a simple customer flow." data-ar="مفهوم لموقع قائمة وطلبات مقهى، يركز على عرض المنتجات بوضوح وتسهيل تجربة العميل.">A café menu and ordering website concept focused on clear product presentation and a simple customer flow.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-card" data-tilt>
+          <div class="project-visual visual-orange">
+            <span class="visual-icon">♜</span>
+            <span class="visual-label" data-en="GAME / WEB" data-ar="لعبة / ويب">GAME / WEB</span>
+            <div class="visual-word">SOUQ AL ARAB</div>
+          </div>
+          <div class="project-info">
+            <div class="project-top"><h3>SOUQ AL ARAB</h3><span class="project-num">05</span></div>
+            <p data-en="A browser-based city and investment game concept with rooms, joining flows, and multiplayer foundations." data-ar="لعبة متصفح عن المدن والاستثمار، تتضمن نظام غرف وآلية انضمام وأساسيات اللعب الجماعي.">A browser-based city and investment game concept with rooms, joining flows, and multiplayer foundations.</p>
+            <div class="tags"><span>JavaScript</span><span>Node.js</span><span>HTML/CSS</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap reveal" id="skills" data-reveal>
+      <div class="section-head">
+        <p class="kicker" data-en="TOOLKIT" data-ar="مجموعة الأدوات">TOOLKIT</p>
+        <h2 data-en="Technologies I work with." data-ar="التقنيات التي أعمل بها.">Technologies I work with.</h2>
+      </div>
+      <div class="skills-panel" data-stagger>
+        <div class="skill-group reveal-card">
+          <h3 data-en="Programming Languages" data-ar="لغات البرمجة">Programming Languages</h3>
+          <div class="skill-list"><span>JavaScript</span><span>Python</span><span>HTML5</span><span>CSS3</span></div>
+        </div>
+        <div class="skill-group reveal-card">
+          <h3 data-en="Frameworks & Tools" data-ar="الأطر والأدوات">Frameworks &amp; Tools</h3>
+          <div class="skill-list"><span>Node.js</span><span>FastAPI</span><span>Playwright</span><span>Git &amp; GitHub</span><span>Prisma</span><span>Baileys</span></div>
+        </div>
+        <div class="skill-group reveal-card">
+          <h3 data-en="Development Areas" data-ar="مجالات التطوير">Development Areas</h3>
+          <div class="skill-list">
+            <span data-en="Web development" data-ar="تطوير الويب">Web development</span>
+            <span data-en="Automation" data-ar="الأتمتة">Automation</span>
+            <span data-en="Bot development" data-ar="تطوير البوتات">Bot development</span>
+            <span data-en="Interactive apps" data-ar="التطبيقات التفاعلية">Interactive apps</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section reveal" id="contact" data-reveal>
+      <div class="wrap contact-inner">
+        <p class="kicker" data-en="LET'S CONNECT" data-ar="لنتواصل">LET'S CONNECT</p>
+        <h2 data-en="Have an idea?<br>Let's build it." data-ar="عندك فكرة؟<br>خلينا ننفذها.">Have an idea?<br>Let's build it.</h2>
+        <p data-en="I'm always interested in discussing creative projects and useful ideas." data-ar="يسعدني دائماً مناقشة المشاريع الإبداعية والأفكار المفيدة.">I'm always interested in discussing creative projects and useful ideas.</p>
+        <a class="btn primary magnetic" id="contactBtn" href="#contact" data-en="Send Message" data-ar="إرسال رسالة">Send Message</a>
+        <small id="contactNote" data-en="Contact email to be added." data-ar="سيتم إضافة البريد الإلكتروني قريباً.">Contact email to be added.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="brand" href="#home" aria-label="Yousef — home"><span class="brand-mark">Y</span><span>yousef<span class="accent">.</span></span></a>
+    <span>© <span id="year"></span> Yousef Mohamed</span>
+    <a href="#home" data-en="Back to top ↑" data-ar="للأعلى ↑">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
